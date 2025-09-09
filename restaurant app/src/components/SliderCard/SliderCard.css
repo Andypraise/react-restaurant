@@ -1,0 +1,40 @@
+.card{
+    background-color: white;
+    text-align: center;
+    height: 535px;
+    width: 350px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.card h3{
+    margin-top: 40px;
+    color: orange;
+    font-size: 25px;
+}
+.card h2{
+    font-size: 30px;
+    margin-top: 10px;
+}
+.card p{
+    margin-top: 10px;
+     color: #B8B8B8;
+     font-size: 20px;
+     font-weight: 100;
+}
+.card img{
+    width: 350px;
+}
+.card button{
+    width: 100px;
+    height: 40px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    background-color: orange;
+    color: white;
+    text-align: center;
+    margin-top: 20px;
+}
+.card button:hover{
+    background-color: rgba(136, 90, 5, 0.712);
+}

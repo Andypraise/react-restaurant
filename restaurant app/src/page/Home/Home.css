@@ -1,0 +1,98 @@
+body {
+  font-family: "Playfair Display" serif;
+}
+.home-feature {
+  background-image: url(../../assets/image1.png);
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+.home-feature h1 {
+  text-align: center;
+  font-size: 70px;
+  color: white;
+}
+.home-feature p {
+  font-size: 22px;
+  color: rgb(228, 226, 226);
+}
+.btn button {
+  width: 155px;
+  height: 50px;
+  border: 2px solid white;
+  background: transparent;
+  outline: none;
+  font-size: 17px;
+  color: white;
+  cursor: pointer;
+}
+.btn {
+  margin-top: 35px;
+}
+.btn button:hover {
+  background-color: white;
+  color: black;
+}
+/* Keyframes for fade-in from right */
+@keyframes fadeInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(50px); /* start from right */
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0); /* back to normal */
+  }
+}
+
+/* Apply to element */
+.fade-in-right {
+  animation: fadeInRight 1s ease-out forwards;
+}
+
+@media(max-width:480px){
+    .home-feature h1{
+        font-size: 27px;
+    }
+    .home-feature p{
+        font-size: 15px;
+    }
+}
+@media(max-width:768px){
+    .home-feature h1{
+        font-size: 40px;
+    }
+    .home-feature p{
+        font-size: 18px;
+    }
+    .btn button{
+        width: 300px;
+    }
+}
+@media(max-width:991px){
+  .home-feature h1{
+    font-size: 40px;
+  }
+}
+@media(max-width:545px){
+  .home-feature h1{
+    font-size: 30px;
+  }
+    .home-feature p{
+    font-size: 16px;
+  }
+}
+@media(max-width:370px){
+  .home-feature h1{
+    font-size: 20px;
+  }
+  .home-feature p{
+    font-size: 10px;
+  }
+}
